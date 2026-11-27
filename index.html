@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Agua - Mi Página Web</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #333333;
+            line-height: 1.8;
+        }
+
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e0e0e0;
+            padding: 20px 50px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #0077b6;
+            text-decoration: none;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #444444;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #0077b6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #ffffff;
+        }
+
+        .carousel {
+            position: relative;
+            max-width: 700px;
+            height: 320px;
+            margin: 0 auto 50px auto;
+            overflow: hidden;
+            border-radius: 10px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .carousel-images {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+            height: 100%;
+        }
+
+        .carousel-images img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(255, 255, 255, 0.85);
+            color: #222222;
+            border: 1px solid #cccccc;
+            padding: 10px 15px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            border-radius: 50%;
+            transition: background-color 0.3s;
+        }
+
+        .carousel-btn:hover {
+            background-color: #ffffff;
+        }
+
+        .prev { left: 15px; }
+        .next { right: 15px; }
+
+        .contenido h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #0077b6;
+            font-size: 2.2rem;
+        }
+
+        .contenido p {
+            margin-bottom: 25px;
+            text-align: justify;
+            font-size: 1.05rem;
+            color: #333333;
+        }
+
+        .botones-accion {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 45px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primario {
+            background-color: #0077b6;
+            color: #ffffff;
+            border: 2px solid #0077b6;
+        }
+
+        .btn-primario:hover {
+            background-color: #005f8f;
+            border-color: #005f8f;
+        }
+
+        .btn-secundario {
+            background-color: #ffffff;
+            color: #0077b6;
+            border: 2px solid #0077b6;
+        }
+
+        .btn-secundario:hover {
+            background-color: #e8f6ff;
+        }
+
+        footer {
+            background-color: #ffffff;
+            border-top: 1px solid #e0e0e0;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+            color: #666666;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#inicio" class="logo">El Agua</a>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#articulos">Artículos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" id="inicio">
+
+        <section class="carousel" id="galeria">
+            <div class="carousel-images" id="slideContainer">
+                <img src="https://picsum.photos/id/1016/700/320" alt="Río y naturaleza">
+                <img src="https://picsum.photos/id/1019/700/320" alt="Costa y mar">
+                <img src="https://picsum.photos/id/1025/700/320" alt="Gotas de agua">
+            </div>
+            <button class="carousel-btn prev" onclick="moverCarrusel(-1)">&#10094;</button>
+            <button class="carousel-btn next" onclick="moverCarrusel(1)">&#10095;</button>
+        </section>
+
+        <section class="contenido" id="articulos">
+            <h1>El Agua: Fuente de Vida</h1>
+
+            <p>
+                El agua es uno de los recursos más importantes del planeta y es indispensable para la vida de todos los seres vivos. Cubre aproximadamente el 71% de la superficie de la Tierra y se encuentra en océanos, ríos, lagos, glaciares y en el subsuelo. Sin agua no sería posible la existencia de plantas, animales ni seres humanos, ya que participa en casi todos los procesos vitales.
+            </p>
+
+            <p>
+                En el cuerpo humano, el agua representa cerca del 60% de nuestro peso y cumple funciones esenciales como transportar nutrientes, regular la temperatura corporal y eliminar desechos. Por eso es fundamental beber suficiente agua todos los días. Una buena hidratación mejora la concentración, la energía y el funcionamiento de los órganos.
+            </p>
+
+            <p>
+                El agua también es clave para la agricultura, la industria y la generación de energía. Con ella se riegan los cultivos que producen nuestros alimentos, se elaboran miles de productos y se produce electricidad en las centrales hidroeléctricas. Sin embargo, a pesar de su importancia, el agua dulce disponible para el consumo es muy escasa, pues la mayor parte es agua salada de los océanos.
+            </p>
+
+            <p>
+                Lamentablemente, el agua se está contaminando y desperdiciando a un ritmo alarmante. El uso excesivo, la basura, los productos químicos y el cambio climático afectan ríos, lagos y mantos acuíferos. Por ello es necesario cuidarla: cerrar la llave mientras nos cepillamos los dientes, reparar fugas, no tirar basura en ríos y reutilizar el agua cuando sea posible son acciones pequeñas que hacen una gran diferencia.
+            </p>
+
+            <p>
+                Finalmente, cuidar el agua es una responsabilidad de todos. Cada gota cuenta y cada acción de ahorro ayuda a garantizar que las futuras generaciones también puedan disfrutar de este recurso. Si aprendemos a valorarla y a usarla de manera responsable, contribuiremos a un planeta más sano, equilibrado y sostenible para todos.
+            </p>
+        </section>
+
+        <section class="botones-accion" id="contacto">
+            <a href="https://www.google.com/search?q=como+cuidar+el+agua" target="_blank" class="btn btn-primario">Cómo Cuidar el Agua</a>
+            <a href="#inicio" class="btn btn-secundario">Volver Arriba</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 El Agua. Todos los derechos reservados.</p>
+        <p>Desarrollado con HTML5 y CSS3 en Visual Studio Code.</p>
+    </footer>
+
+    <script>
+        let indiceActual = 0;
+
+        function moverCarrusel(direccion) {
+            const contenedor = document.getElementById('slideContainer');
+            const totalImagenes = contenedor.children.length;
+            
+            indiceActual = (indiceActual + direccion + totalImagenes) % totalImagenes;
+            contenedor.style.transform = `translateX(-${indiceActual * 100}%)`;
+        }
+    </script>
+
+</body>
+</html>
